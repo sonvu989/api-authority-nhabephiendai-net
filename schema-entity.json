@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FurnitureStore",
+  "name": "Tủ bếp hiện đại Sơn Vũ",
+  "url": "https://nhabephiendai.net",
+  "author": "Son Vu Canh Nau",
+  "address": "Thanh Xuân, Hà Nội",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "20.9987576",
+    "longitude": "105.8128886"
+  }
+}
